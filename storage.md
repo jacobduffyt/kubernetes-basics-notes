@@ -1,0 +1,4 @@
+# Storage
+- PersistentVolume
+- PersistentVolumeClaim
+- StorageClass
